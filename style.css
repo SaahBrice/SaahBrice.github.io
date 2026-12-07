@@ -95,8 +95,7 @@ h3 span { font-weight: 500; color: var(--ink-2); }
 .art .radio path:nth-child(2) { animation-delay: 0.3s; }
 .art .radio path:nth-child(3) { animation-delay: 0.6s; }
 @keyframes pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
-.art .cut { fill: none; stroke: #9bd99d; stroke-width: 13; stroke-linecap: square; stroke-dasharray: 100; stroke-dashoffset: 100; animation: mow 14s linear infinite; }
-@keyframes mow { to { stroke-dashoffset: 0; } }
+.art .cut { fill: none; stroke: #9bd99d; stroke-width: 13; stroke-linecap: butt; stroke-linejoin: round; stroke-dasharray: 100 200; stroke-dashoffset: 101; }
 .art .boundary { fill: none; stroke: #e8590c; stroke-width: 2; stroke-dasharray: 5 4; }
 .art .glow { animation: blink 1.2s ease-in-out infinite; }
 .art .smoke { fill: none; stroke: #aeb7c2; stroke-width: 1.6; stroke-linecap: round; opacity: 0.8; animation: rise 3s ease-in-out infinite; }
@@ -179,7 +178,6 @@ footer { border-top: 1px solid var(--line); padding-top: 24px; padding-bottom: 4
   .id { flex-direction: column; align-items: flex-start; gap: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero-waves .drift, .art .chain, .art .led, .art .radio path, .art .cut, .art .glow, .art .smoke, .art .tower .sig path, .art .flow { animation: none; }
-  .art .cut { stroke-dashoffset: 0; }
+  .hero-waves .drift, .art .chain, .art .led, .art .radio path, .art .glow, .art .smoke, .art .tower .sig path, .art .flow { animation: none; }
   html { scroll-behavior: auto; }
 }
