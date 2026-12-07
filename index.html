@@ -4,119 +4,287 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Saah Brice · Embedded Systems &amp; Electronics Engineer</title>
-  <meta name="description" content="Saah Brice, embedded systems and electronics engineer in Padova, Italy. Firmware in C/C++ for Nordic and STM32 microcontrollers, signal processing and low-power optimization.">
+  <meta name="description" content="Saah Brice, embedded systems and electronics engineer in Padova, Italy. Firmware in C/C++ for Nordic and STM32 microcontrollers, digital signal processing and computational optimization for low-power systems.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
+  <nav class="chapters" aria-label="Sections">
     <div class="wrap">
-      <p class="where">Padova, Italy · open to roles in Italy and the EU</p>
-      <h1>Saah Brice</h1>
-      <p class="title">Embedded Systems &amp; Electronics Engineer</p>
-      <p class="lead">I write firmware in C and C++ for Nordic and STM32 microcontrollers, and I like making it fast: at M31 I took a power meter's per-sample computation from 8 µs down to 1 µs.</p>
-      <nav class="links" aria-label="Contact">
-        <a href="mailto:saahbrice98@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/saah-brice-1914181b8" rel="me">LinkedIn</a>
-        <a href="https://github.com/SaahBrice" rel="me">GitHub</a>
-      </nav>
+      <a class="me" href="#top">Saah Brice</a>
+      <span class="nav-links">
+        <a href="#story">Story</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </span>
+    </div>
+  </nav>
+
+  <!-- ============================================================ hero -->
+  <header class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="intro">
+        <div class="id">
+          <img class="avatar" src="https://avatars.githubusercontent.com/u/89690746?v=4" alt="Saah Brice" width="88" height="88">
+          <div>
+            <p class="where">Padova, Italy · relocation within Italy and EU</p>
+            <h1>Saah Brice</h1>
+          </div>
+        </div>
+        <p class="title">Embedded Systems &amp; Electronics Engineer</p>
+        <p class="lead">Electronic engineering graduate specializing in embedded firmware development, digital signal processing, and computational optimization for low-power systems.</p>
+        <div class="actions">
+          <a class="btn primary" href="#experience">See my work</a>
+          <a class="btn" href="mailto:saahbrice98@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/saah-brice-1914181b8" rel="me">LinkedIn</a>
+          <a class="btn" href="https://github.com/SaahBrice" rel="me">GitHub</a>
+        </div>
+      </div>
+
+      <!-- signature: a logic analyzer showing a real result -->
+      <figure class="analyzer" aria-label="Per-sample computation time on the power meter firmware, before and after optimization: 8 microseconds down to 1 microsecond">
+        <div class="an-head"><span class="dot"></span><span>cycle counter · per-sample computation</span></div>
+        <svg viewBox="0 0 360 150" role="img" aria-hidden="true">
+          <defs>
+            <pattern id="before" width="120" height="30" patternUnits="userSpaceOnUse">
+              <path d="M0 26 H6 V4 H102 V26 H120" fill="none" stroke="#f08c4a" stroke-width="2"/>
+            </pattern>
+            <pattern id="after" width="40" height="30" patternUnits="userSpaceOnUse">
+              <path d="M0 26 H6 V4 H18 V26 H40" fill="none" stroke="#3ddc97" stroke-width="2"/>
+            </pattern>
+          </defs>
+          <text x="0" y="24" class="ch">BEFORE</text>
+          <g class="scroll slow"><rect x="0" y="30" width="720" height="30" fill="url(#before)"/></g>
+          <text x="0" y="92" class="ch">AFTER</text>
+          <g class="scroll fast"><rect x="0" y="98" width="720" height="30" fill="url(#after)"/></g>
+          <line x1="0" x2="360" y1="64" y2="64" class="grid"/>
+          <line x1="0" x2="360" y1="132" y2="132" class="grid"/>
+        </svg>
+        <figcaption><b>8 µs → 1 µs</b> per sample · <b>80%</b> less active computation time · nRF54L15</figcaption>
+      </figure>
     </div>
   </header>
 
   <main>
-    <section class="featured wrap" aria-labelledby="pw">
-      <div class="sec-head">
-        <h2 id="pw">Protocol World</h2>
-        <a class="open" href="/protocol-world/">Open full screen ↗</a>
-      </div>
-      <p class="sec-lead">How embedded devices talk, from sensor to cloud. Press play, click any wire or device to look inside, drag things around.</p>
-      <div class="frame">
-        <iframe src="/protocol-world/" title="Protocol World, an interactive map of embedded communication protocols" loading="lazy"></iframe>
-      </div>
-      <p class="note">I2C, SPI and UART bit by bit on the wires; BLE, Wi-Fi, LoRa, MQTT and HTTP as packets you can open byte by byte. <a href="https://github.com/SaahBrice/protocol-world">Source on GitHub</a>.</p>
+    <!-- ============================================================ story -->
+    <section class="wrap" id="story" aria-labelledby="story-h">
+      <p class="kicker">The story so far</p>
+      <h2 id="story-h">From soldering boards to optimizing firmware</h2>
+      <ol class="story">
+        <li><span class="yr">2017</span><div><b>Buea, Cameroon.</b> Bachelor's in Electronic Engineering. The final project: a solar-powered, IoT-based smart waste management system.</div></li>
+        <li><span class="yr">2021</span><div><b>Douala.</b> Electronics Assembly &amp; Rework Technician at HNC Electric: PCB assembly, soldering, repair, and training new technicians.</div></li>
+        <li><span class="yr">2023</span><div><b>Padua, Italy.</b> Master's in Smart Industry and Automotive Engineering at the University of Padua.</div></li>
+        <li><span class="yr">2025</span><div><b>Castelfranco Veneto.</b> Firmware for autonomous robotic lawn mowers at STIGA: path planning, navigation and obstacle avoidance on STM32.</div></li>
+        <li><span class="yr">2026</span><div><b>Padova.</b> Low-power firmware for a bicycle power meter at M31 on the Nordic nRF54L15, and a graduate.</div></li>
+      </ol>
     </section>
 
-    <section class="wrap" aria-labelledby="about">
-      <h2 id="about">About</h2>
-      <p class="prose">Electronic engineering graduate specializing in embedded firmware development, digital signal processing, and computational optimization for low-power systems. Hands-on R&amp;D experience developing and validating C/C++ firmware on Nordic and STM32 microcontrollers, with applications in sensor-based measurement systems and autonomous robotics. Proficient in Python, hardware debugging, and algorithm performance optimization, with additional experience in PCB design and electronic hardware testing.</p>
+    <!-- ============================================================ experience -->
+    <section class="wrap" id="experience" aria-labelledby="exp-h">
+      <p class="kicker">Professional experience</p>
+      <h2 id="exp-h">Where I've built things</h2>
 
-      <div class="timeline">
-        <article>
-          <p class="when">07/2026 – now · Padova</p>
-          <h3>Embedded Systems Engineer Intern, R&amp;D · M31 Srl</h3>
-          <p>Firmware for a bicycle power meter on the Nordic nRF54L15. I simplify the measurement algorithms, validate them with Python simulations, and profile them with hardware cycle counters: per-sample computation went from 8 µs to 1 µs, an 80% saving in active computation time.</p>
-        </article>
-        <article>
-          <p class="when">07/2025 – 02/2026 · Castelfranco Veneto</p>
-          <h3>Firmware Development Intern, R&amp;D · STIGA S.p.A.</h3>
-          <p>Path planning, navigation and obstacle avoidance in C++ for robotic lawn mowers, using Clipper for lawn boundaries and no-go zones. Debugged on STM32 with FreeRTOS, simulations, log analysis and field tests; builds ran through a Jenkins CI pipeline.</p>
-        </article>
-        <article>
+      <article class="job">
+        <figure class="art" aria-hidden="true">
+          <svg viewBox="0 0 320 200">
+            <circle cx="96" cy="104" r="62" class="ring"/>
+            <circle cx="96" cy="104" r="50" class="ring-in"/>
+            <circle cx="96" cy="104" r="12" class="hub"/>
+            <g class="crank"><path d="M96 104 L150 150" class="arm"/><rect x="140" y="146" width="28" height="9" rx="3" class="pedal"/></g>
+            <rect x="66" y="88" width="34" height="22" rx="3" class="chip"/><text x="83" y="102" class="chip-t">nRF54</text>
+            <path d="M104 80 q8 -8 16 0 M100 72 q12 -14 24 0" class="ble"/>
+            <text x="190" y="62" class="lbl">per sample</text>
+            <rect x="190" y="72" width="112" height="16" rx="3" class="bar-before"/><text x="296" y="84" class="bar-t" text-anchor="end">8 µs</text>
+            <rect x="190" y="96" width="14" height="16" rx="3" class="bar-after"/><text x="210" y="108" class="bar-t dark">1 µs</text>
+            <text x="190" y="140" class="big">−87.5%</text>
+          </svg>
+        </figure>
+        <div class="job-body">
+          <p class="when">07/2026 – Present · Padova, Italy</p>
+          <h3>Embedded System Engineer Intern <span>(Low Power Devices / R&amp;D)</span></h3>
+          <p class="org">M31 Srl</p>
+          <ul>
+            <li>Contribute to R&amp;D of the firmware of a bicycle power meter, focusing on the numerical/algebraic simplification of algorithms using C/C++ on Nordic nRF54L15 MCU, supported by Python-based simulations and validation.</li>
+            <li>Profile and optimize computation time using hardware cycle counters, reducing per-sample computation time from 8 µs to 1 µs (87.5%) and 80% savings in active computation time, inspecting with test bench equipment.</li>
+          </ul>
+          <p class="tags"><span>C/C++</span><span>nRF54L15</span><span>Python</span><span>Cycle counters</span><span>Low power</span></p>
+        </div>
+      </article>
+
+      <article class="job">
+        <figure class="art" aria-hidden="true">
+          <svg viewBox="0 0 320 200">
+            <defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e8590c" stroke-width="2"/></pattern></defs>
+            <path d="M30 40 L250 26 L292 120 L230 176 L50 168 Z" class="lawn"/>
+            <path d="M178 68 L228 64 L234 108 L182 110 Z" fill="url(#hatch)" class="nogo"/>
+            <circle cx="128" cy="140" r="12" class="obstacle"/>
+            <path id="mow" d="M46 50 L246 46 L250 58 L48 60 L50 76 L168 76 L168 90 L50 90 L52 104 L168 104 L168 120 L272 120 L276 132 L152 132 L152 160 L62 160" class="path"/>
+            <g class="mower"><rect x="-8" y="-6" width="16" height="12" rx="4"/><animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#mow"/></animateMotion></g>
+            <text x="206" y="92" class="lbl nogo-t" text-anchor="middle">no-go</text>
+          </svg>
+        </figure>
+        <div class="job-body">
+          <p class="when">07/2025 – 02/2026 · Castelfranco Veneto, Italy</p>
+          <h3>Firmware Development Intern <span>(R&amp;D)</span></h3>
+          <p class="org">STIGA S.p.A.</p>
+          <ul>
+            <li>Designed and optimized embedded C++ algorithms for autonomous robotic lawn mowers, focusing on pathfinding, route planning, and navigation.</li>
+            <li>Developed and enhanced obstacle avoidance and recovery algorithms, leveraging Clipper-based geometric processing of lawn boundaries, obstacle regions, and no-go zones to improve navigation reliability and safety.</li>
+            <li>Debugged and validated firmware on STM32 microcontrollers using FreeRTOS, Python-based simulations, runtime log analysis, and real-world robotic testing; built firmware through a Jenkins-based CI/CD pipeline.</li>
+          </ul>
+          <p class="tags"><span>C++</span><span>STM32</span><span>FreeRTOS</span><span>Path planning</span><span>Clipper</span><span>Jenkins CI</span></p>
+        </div>
+      </article>
+
+      <article class="job">
+        <figure class="art" aria-hidden="true">
+          <svg viewBox="0 0 320 200">
+            <rect x="30" y="40" width="230" height="130" rx="8" class="pcb"/>
+            <path d="M60 70 H140 V110 H200 M60 140 H110 V120 M220 60 V150 H170" class="trace"/>
+            <rect x="120" y="92" width="44" height="36" rx="3" class="ic"/>
+            <rect x="70" y="120" width="24" height="10" rx="2" class="res"/>
+            <rect x="200" y="74" width="10" height="24" rx="2" class="res"/>
+            <g class="joints"><circle cx="60" cy="70" r="4"/><circle cx="200" cy="110" r="4"/><circle cx="60" cy="140" r="4"/><circle cx="220" cy="60" r="4"/><circle cx="220" cy="150" r="4"/><circle cx="170" cy="150" r="4"/></g>
+            <path d="M298 18 L236 98" class="iron"/><path d="M236 98 L228 108" class="tip"/>
+            <path d="M226 96 q-6 -10 0 -18 q6 -8 0 -16" class="smoke"/>
+          </svg>
+        </figure>
+        <div class="job-body">
           <p class="when">09/2021 – 08/2023 · Douala, Cameroon</p>
-          <h3>Electronics Assembly &amp; Rework Technician · HNC Electric Cameroon</h3>
-          <p>PCB assembly, soldering and component replacement from circuit diagrams, and training new technicians.</p>
-        </article>
-        <article>
-          <p class="when">09/2023 – 12/2026 · graduated</p>
-          <h3>Master's Degree in Smart Industry and Automotive Engineering · University of Padua</h3>
-          <p>Thesis: computational optimization of sensor-based measurement algorithms for low-power embedded systems.</p>
-        </article>
-        <article>
-          <p class="when">10/2017 – 07/2021</p>
-          <h3>Bachelor's Degree in Electronic Engineering · University of Buea</h3>
-          <p>Thesis: a solar-powered, IoT-based smart waste management system.</p>
-        </article>
-      </div>
+          <h3>Electronics Assembly &amp; Rework Technician</h3>
+          <p class="org">HNC Electric Cameroon</p>
+          <ul>
+            <li>Performed PCB assembly, soldering, desoldering, and replacement of defective electronic components, following circuit diagrams and inspecting solder joints to ensure repair quality.</li>
+            <li>Trained new technicians in electronic component handling, soldering, and repair procedures, providing continued remote technical guidance to support operational continuity.</li>
+          </ul>
+          <p class="tags"><span>PCB assembly</span><span>Soldering &amp; rework</span><span>Circuit diagrams</span><span>Training</span></p>
+        </div>
+      </article>
     </section>
 
-    <section class="wrap" aria-labelledby="skills">
-      <h2 id="skills">Skills</h2>
-      <div class="skills">
-        <div><h3>Embedded &amp; firmware</h3><p>STM32 · Nordic nRF54 · ESP32 / ESP8266 · Arduino · TI Tiva C · FreeRTOS · Zephyr · MicroPython · hardware profiling</p></div>
-        <div><h3>Protocols &amp; IoT</h3><p>SPI · I²C · UART · CAN · Modbus · MQTT · HTTP · BLE · ANT+</p></div>
-        <div><h3>Languages</h3><p>C · C++ · Python · JavaScript · HTML/CSS · MATLAB</p></div>
-        <div><h3>Signals &amp; algorithms</h3><p>DSP · digital filtering · numerical optimization · real-time processing · computational geometry · path planning · sensor fusion</p></div>
-        <div><h3>Hardware</h3><p>PCB design (Altium) · LTspice · circuit design · assembly &amp; rework · oscilloscope · logic analyzer</p></div>
-        <div><h3>Software &amp; tools</h3><p>Git · GitLab · Linux · CI · Keil · STM32CubeIDE · REST APIs · Django · SQL · MongoDB · Firebase</p></div>
-      </div>
-    </section>
-
-    <section class="wrap" aria-labelledby="projects">
-      <h2 id="projects">Projects &amp; awards</h2>
+    <!-- ============================================================ projects & awards -->
+    <section class="wrap" id="projects" aria-labelledby="proj-h">
+      <p class="kicker">Projects &amp; awards</p>
+      <h2 id="proj-h">Problems I've taken on</h2>
       <div class="cards">
         <article class="card">
+          <figure class="art small" aria-hidden="true">
+            <svg viewBox="0 0 300 150">
+              <g class="net">
+                <path d="M40 75 L100 35 L170 50 L240 30 M100 35 L120 110 L200 115 L260 85 M170 50 L200 115 M40 75 L120 110 M240 30 L260 85"/>
+              </g>
+              <g class="nodes">
+                <circle cx="40" cy="75" r="9" class="on"/><circle cx="100" cy="35" r="9" class="on"/><circle cx="170" cy="50" r="9" class="sleep"/>
+                <circle cx="240" cy="30" r="9" class="on"/><circle cx="120" cy="110" r="9" class="sleep"/><circle cx="200" cy="115" r="9" class="on"/><circle cx="260" cy="85" r="9" class="on"/>
+              </g>
+              <text x="160" y="40" class="lbl">sleep</text>
+            </svg>
+          </figure>
+          <p class="when">04/2024 – 07/2024 · Project</p>
+          <h3>GreenEdge Competition Project</h3>
+          <p>Developed a mathematical optimization solution using Google OR-Tools and the SCIP solver to minimize energy consumption in communication networks while accounting for network performance constraints.</p>
+          <p class="tags"><span>OR-Tools</span><span>SCIP</span><span>Optimization</span></p>
+        </article>
+
+        <article class="card">
+          <figure class="art small" aria-hidden="true">
+            <svg viewBox="0 0 300 150">
+              <g class="db"><ellipse cx="46" cy="40" rx="22" ry="7"/><path d="M24 40 V60 a22 7 0 0 0 44 0 V40"/><ellipse cx="46" cy="88" rx="22" ry="7"/><path d="M24 88 V108 a22 7 0 0 0 44 0 V88"/></g>
+              <path d="M76 64 H112 M76 98 H112" class="flow"/>
+              <g class="net small-net"><path d="M130 80 L160 50 L195 72 L170 110 Z M160 50 L170 110"/></g>
+              <g class="nodes"><circle cx="130" cy="80" r="6" class="on"/><circle cx="160" cy="50" r="6" class="on"/><circle cx="195" cy="72" r="6" class="on"/><circle cx="170" cy="110" r="6" class="on"/></g>
+              <path d="M212 80 H232" class="flow"/>
+              <g class="list"><rect x="240" y="48" width="44" height="12" rx="3"/><rect x="240" y="66" width="44" height="12" rx="3"/><rect x="240" y="84" width="44" height="12" rx="3"/></g>
+              <text x="236" y="118" class="lbl">top 5</text>
+            </svg>
+          </figure>
+          <p class="when">31/07/2026 · Award</p>
+          <h3>NSRI International Research Hackathon 2026</h3>
+          <p>Ranked among the top five for developing a computational pipeline integrating biomedical datasets to identify potential drug repurposing candidates, with findings cross-referenced against clinical trial databases.</p>
+          <p class="tags"><span>Data pipeline</span><span>Biomedical datasets</span><span>Top five</span></p>
+        </article>
+
+        <article class="card">
+          <figure class="art small" aria-hidden="true">
+            <svg viewBox="0 0 300 150">
+              <g class="sun"><circle cx="252" cy="34" r="12"/></g>
+              <path d="M120 40 L190 30 L196 52 L126 62 Z" class="panel"/>
+              <path d="M140 60 V74" class="pole"/>
+              <rect x="110" y="74" width="60" height="62" rx="5" class="bin"/>
+              <rect x="104" y="68" width="72" height="9" rx="3" class="lid"/>
+              <g class="level"><rect x="120" y="116" width="40" height="12" rx="2"/><rect x="120" y="100" width="40" height="12" rx="2"/><rect x="120" y="84" width="40" height="12" rx="2" class="empty"/></g>
+              <path d="M200 90 q10 -10 20 0 M194 82 q16 -18 32 0" class="wifi"/>
+            </svg>
+          </figure>
+          <p class="when">06/08/2021 · Award</p>
+          <h3>Challenge Physique Expérimentale Afrique</h3>
+          <p>Recognized by the Association pour la Promotion Scientifique de l'Afrique for the design and implementation of a solar-powered IoT-based smart waste management system.</p>
+          <p class="tags"><span>IoT</span><span>Solar power</span><span>Sensors</span></p>
+        </article>
+      </div>
+
+      <aside class="tool">
+        <div class="tool-text">
+          <p class="kicker">Built for learning</p>
           <h3>Protocol World</h3>
-          <p>An interactive isometric map of embedded and IoT protocols, with every bit and byte checked by tests.</p>
-          <p class="card-links"><a href="/protocol-world/">Live</a> · <a href="https://github.com/SaahBrice/protocol-world">Code</a></p>
+          <p>An interactive map of the protocols I work with every day, from sensor to cloud. Press play and click any wire.</p>
+          <p><a class="btn primary" href="/protocol-world/">Open it full screen</a> <a class="btn" href="https://github.com/SaahBrice/protocol-world">Code</a></p>
+        </div>
+        <div class="frame"><iframe src="/protocol-world/" title="Protocol World, an interactive map of embedded communication protocols" loading="lazy"></iframe></div>
+      </aside>
+    </section>
+
+    <!-- ============================================================ education -->
+    <section class="wrap" id="education" aria-labelledby="edu-h">
+      <p class="kicker">Education</p>
+      <h2 id="edu-h">Where I learned it</h2>
+      <div class="edu">
+        <article>
+          <p class="when">09/2023 – 12/2026 · Padua, Italy · Graduated</p>
+          <h3>Master's Degree in Smart Industry and Automotive Engineering</h3>
+          <p class="org">University of Padua</p>
+          <p class="thesis"><span>Thesis</span>Computational Optimization of Sensor-Based Measurement Algorithms for Low-Power Embedded Systems</p>
         </article>
-        <article class="card">
-          <h3>GreenEdge competition</h3>
-          <p class="when">04/2024 – 07/2024</p>
-          <p>An optimization model with Google OR-Tools and the SCIP solver that lowers the energy used by communication networks while keeping their performance.</p>
-        </article>
-        <article class="card">
-          <h3>NSRI International Research Hackathon</h3>
-          <p class="when">07/2026 · top five</p>
-          <p>A pipeline joining biomedical datasets to find drug repurposing candidates, cross-checked against clinical trial databases.</p>
-        </article>
-        <article class="card">
-          <h3>Solar IoT smart waste management</h3>
-          <p class="when">2021 · Challenge Physique Expérimentale Afrique</p>
-          <p>My bachelor project, recognized by the Association pour la Promotion Scientifique de l'Afrique.</p>
+        <article>
+          <p class="when">10/2017 – 07/2021 · Buea, Cameroon</p>
+          <h3>Bachelor's Degree in Electronic Engineering</h3>
+          <p class="org">University of Buea</p>
+          <p class="thesis"><span>Thesis</span>Design and implementation of a solar powered IoT based smart waste management system</p>
         </article>
       </div>
     </section>
 
-    <section class="wrap contact" aria-labelledby="contact">
-      <h2 id="contact">Contact</h2>
-      <p class="prose">The quickest way to reach me is email. I speak English and French natively and Italian conversationally.</p>
-      <nav class="links" aria-label="Contact links">
-        <a href="mailto:saahbrice98@gmail.com">saahbrice98@gmail.com</a>
-        <a href="https://www.linkedin.com/in/saah-brice-1914181b8" rel="me">LinkedIn</a>
-        <a href="https://github.com/SaahBrice" rel="me">GitHub</a>
-      </nav>
+    <!-- ============================================================ skills -->
+    <section class="wrap" id="skills" aria-labelledby="skills-h">
+      <p class="kicker">Skills</p>
+      <h2 id="skills-h">What I work with</h2>
+      <div class="skills">
+        <div><h3>Embedded Systems &amp; Firmware</h3><p>STM32 · Nordic nRF54 · ESP32/ESP8266 · Arduino · TI LaunchPad (Tiva C) · FreeRTOS · Zephyr RTOS · MicroPython · Embedded Firmware Development · Hardware Profiling</p></div>
+        <div><h3>Communication Protocols &amp; IoT</h3><p>SPI · I²C · UART · CAN · Modbus · MQTT · HTTP · BLE · ANT+</p></div>
+        <div><h3>Signal Processing &amp; Algorithms</h3><p>Digital Signal Processing (DSP) · Digital Filtering · Numerical Algorithm Optimization · Real-Time Processing · Computational Geometry · Path Planning · Obstacle Avoidance · Sensor data processing and fusion</p></div>
+        <div><h3>Programming and Scripting</h3><p>C · C++ · Python · JavaScript · HTML/CSS · MATLAB</p></div>
+        <div><h3>Electronics &amp; Hardware Design</h3><p>PCB Design (Altium Designer) · Circuit Simulation (LTspice) · Electronic Circuit Design · PCB Assembly &amp; Rework · Oscilloscope · Logic Analyzer · Bench Power Supplies</p></div>
+        <div><h3>Software Development &amp; Tools</h3><p>Git · GitHub · GitLab · Linux · CI · Keil · STM32CubeIDE · VS Code · Jira · Confluence · Trello</p></div>
+        <div><h3>Web &amp; Database Technologies</h3><p>RESTful APIs · Django · MVC Architecture · MySQL · SQLite · MongoDB · Firebase</p></div>
+        <div><h3>Languages</h3><p>English and French: native / bilingual · Italian: conversational</p></div>
+      </div>
+    </section>
+
+    <!-- ============================================================ contact -->
+    <section class="wrap contact" id="contact" aria-labelledby="contact-h">
+      <p class="kicker">Contact</p>
+      <h2 id="contact-h">Let's build something that runs on very little power</h2>
+      <p class="lead">Open to embedded and firmware roles in Italy and the EU.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:saahbrice98@gmail.com">saahbrice98@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/saah-brice-1914181b8" rel="me">LinkedIn</a>
+        <a class="btn" href="https://github.com/SaahBrice" rel="me">GitHub</a>
+      </div>
     </section>
   </main>
 
-  <footer class="wrap"><p>Saah Nkengmo Rostant Brice · Padova</p></footer>
+  <footer class="wrap"><p>Saah Nkengmo Rostant Brice · Padova, Italy</p></footer>
 </body>
 </html>
