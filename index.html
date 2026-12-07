@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saah Brice · Embedded Systems &amp; Electronics Engineer</title>
+  <meta name="description" content="Saah Brice, embedded systems and electronics engineer in Padova, Italy. Firmware in C/C++ for Nordic and STM32 microcontrollers, signal processing and low-power optimization.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="where">Padova, Italy · open to roles in Italy and the EU</p>
+      <h1>Saah Brice</h1>
+      <p class="title">Embedded Systems &amp; Electronics Engineer</p>
+      <p class="lead">I write firmware in C and C++ for Nordic and STM32 microcontrollers, and I like making it fast: at M31 I took a power meter's per-sample computation from 8 µs down to 1 µs.</p>
+      <nav class="links" aria-label="Contact">
+        <a href="mailto:saahbrice98@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/saah-brice-1914181b8" rel="me">LinkedIn</a>
+        <a href="https://github.com/SaahBrice" rel="me">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="featured wrap" aria-labelledby="pw">
+      <div class="sec-head">
+        <h2 id="pw">Protocol World</h2>
+        <a class="open" href="/protocol-world/">Open full screen ↗</a>
+      </div>
+      <p class="sec-lead">How embedded devices talk, from sensor to cloud. Press play, click any wire or device to look inside, drag things around.</p>
+      <div class="frame">
+        <iframe src="/protocol-world/" title="Protocol World, an interactive map of embedded communication protocols" loading="lazy"></iframe>
+      </div>
+      <p class="note">I2C, SPI and UART bit by bit on the wires; BLE, Wi-Fi, LoRa, MQTT and HTTP as packets you can open byte by byte. <a href="https://github.com/SaahBrice/protocol-world">Source on GitHub</a>.</p>
+    </section>
+
+    <section class="wrap" aria-labelledby="about">
+      <h2 id="about">About</h2>
+      <p class="prose">I'm an electronic engineer finishing a master's in Smart Industry and Automotive Engineering at the University of Padua. Most of my work is embedded firmware: digital signal processing, sensor measurements and squeezing algorithms until they fit a low-power chip. I test on real hardware with an oscilloscope and a logic analyzer next to me, and I also design and assemble PCBs.</p>
+
+      <div class="timeline">
+        <article>
+          <p class="when">07/2026 – now · Padova</p>
+          <h3>Embedded Systems Engineer Intern, R&amp;D · M31 Srl</h3>
+          <p>Firmware for a bicycle power meter on the Nordic nRF54L15. I simplify the measurement algorithms, validate them with Python simulations, and profile them with hardware cycle counters: per-sample computation went from 8 µs to 1 µs, an 80% saving in active computation time.</p>
+        </article>
+        <article>
+          <p class="when">07/2025 – 02/2026 · Castelfranco Veneto</p>
+          <h3>Firmware Development Intern, R&amp;D · STIGA S.p.A.</h3>
+          <p>Path planning, navigation and obstacle avoidance in C++ for robotic lawn mowers, using Clipper for lawn boundaries and no-go zones. Debugged on STM32 with FreeRTOS, simulations, log analysis and field tests; builds ran through a Jenkins CI pipeline.</p>
+        </article>
+        <article>
+          <p class="when">09/2021 – 08/2023 · Douala, Cameroon</p>
+          <h3>Electronics Assembly &amp; Rework Technician · HNC Electric Cameroon</h3>
+          <p>PCB assembly, soldering and component replacement from circuit diagrams, and training new technicians.</p>
+        </article>
+        <article>
+          <p class="when">09/2023 – 12/2026</p>
+          <h3>MSc Smart Industry and Automotive Engineering · University of Padua</h3>
+          <p>Thesis: computational optimization of sensor-based measurement algorithms for low-power embedded systems.</p>
+        </article>
+        <article>
+          <p class="when">10/2017 – 07/2021</p>
+          <h3>BEng Electronic Engineering · University of Buea</h3>
+          <p>Thesis: a solar-powered, IoT-based smart waste management system.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <div class="skills">
+        <div><h3>Embedded &amp; firmware</h3><p>STM32 · Nordic nRF54 · ESP32 / ESP8266 · Arduino · TI Tiva C · FreeRTOS · Zephyr · MicroPython · hardware profiling</p></div>
+        <div><h3>Protocols &amp; IoT</h3><p>SPI · I²C · UART · CAN · Modbus · MQTT · HTTP · BLE · ANT+</p></div>
+        <div><h3>Languages</h3><p>C · C++ · Python · JavaScript · HTML/CSS · MATLAB</p></div>
+        <div><h3>Signals &amp; algorithms</h3><p>DSP · digital filtering · numerical optimization · real-time processing · computational geometry · path planning · sensor fusion</p></div>
+        <div><h3>Hardware</h3><p>PCB design (Altium) · LTspice · circuit design · assembly &amp; rework · oscilloscope · logic analyzer</p></div>
+        <div><h3>Software &amp; tools</h3><p>Git · GitLab · Linux · CI · Keil · STM32CubeIDE · REST APIs · Django · SQL · MongoDB · Firebase</p></div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="projects">
+      <h2 id="projects">Projects &amp; awards</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Protocol World</h3>
+          <p>An interactive isometric map of embedded and IoT protocols, with every bit and byte checked by tests.</p>
+          <p class="card-links"><a href="/protocol-world/">Live</a> · <a href="https://github.com/SaahBrice/protocol-world">Code</a></p>
+        </article>
+        <article class="card">
+          <h3>GreenEdge competition</h3>
+          <p class="when">04/2024 – 07/2024</p>
+          <p>An optimization model with Google OR-Tools and the SCIP solver that lowers the energy used by communication networks while keeping their performance.</p>
+        </article>
+        <article class="card">
+          <h3>NSRI International Research Hackathon</h3>
+          <p class="when">07/2026 · top five</p>
+          <p>A pipeline joining biomedical datasets to find drug repurposing candidates, cross-checked against clinical trial databases.</p>
+        </article>
+        <article class="card">
+          <h3>Solar IoT smart waste management</h3>
+          <p class="when">2021 · Challenge Physique Expérimentale Afrique</p>
+          <p>My bachelor project, recognized by the Association pour la Promotion Scientifique de l'Afrique.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap contact" aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <p class="prose">The quickest way to reach me is email. I speak English and French natively and Italian conversationally.</p>
+      <nav class="links" aria-label="Contact links">
+        <a href="mailto:saahbrice98@gmail.com">saahbrice98@gmail.com</a>
+        <a href="https://www.linkedin.com/in/saah-brice-1914181b8" rel="me">LinkedIn</a>
+        <a href="https://github.com/SaahBrice" rel="me">GitHub</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="wrap"><p>Saah Nkengmo Rostant Brice · Padova</p></footer>
+</body>
+</html>
