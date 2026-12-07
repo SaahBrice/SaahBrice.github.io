@@ -19,7 +19,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 var(--ui); }
 a { color: inherit; }
 :focus-visible { outline: 2px solid #4dabf7; outline-offset: 3px; border-radius: 6px; }
-.wrap { max-width: 1060px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
 
 /* ------------------------------------------------------------ chapter nav */
 .chapters { position: sticky; top: 0; z-index: 10; background: rgba(14, 21, 31, 0.92); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
@@ -55,7 +55,7 @@ h1 { margin: 0; font-size: clamp(40px, 6.4vw, 64px); line-height: 1.04; letter-s
 .hero .btn.primary { background: #3ddc97; border-color: #3ddc97; color: var(--night); }
 
 /* ------------------------------------------------------------ sections */
-main > section.wrap { padding-top: 88px; padding-bottom: 8px; }
+.main-col > section { padding-top: 88px; padding-bottom: 8px; }
 h2 { margin: 0 0 28px; font-size: clamp(26px, 3.4vw, 32px); line-height: 1.2; letter-spacing: -0.01em; padding-bottom: 12px; border-bottom: 2px solid var(--line); position: relative; }
 h2::after { content: ''; position: absolute; left: 0; bottom: -2px; width: 56px; height: 2px; background: var(--green); }
 h3 { margin: 0; font-size: 18px; line-height: 1.35; }
@@ -155,13 +155,14 @@ h3 span { font-weight: 500; color: var(--ink-2); }
 .thesis span { display: block; font: 600 11px var(--mono); font-style: normal; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
 
 /* skills */
-.skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-.skills > div { padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; }
-.skills h3 { font-size: 15.5px; }
-.skills p { margin: 6px 0 0; font-size: 14.5px; color: var(--ink-2); }
+.skills { display: grid; gap: 8px; }
+.skills > div { padding: 0; }
+.skills h3 { font-size: 12.5px; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0 0; }
+.chips span { font: 500 10.5px/1.35 var(--mono); padding: 2px 6px; border-radius: 6px; background: var(--soft); color: var(--ink-2); }
 
 /* contact */
-main > section.contact { padding-bottom: 72px; }
+.main-col { min-width: 0; padding-bottom: 72px; }
 footer { border-top: 1px solid var(--line); padding-top: 24px; padding-bottom: 40px; color: var(--muted); font-size: 13px; }
 
 /* ------------------------------------------------------------ small screens */
@@ -199,3 +200,21 @@ footer { border-top: 1px solid var(--line); padding-top: 24px; padding-bottom: 4
 .write-up li + li { margin-top: 6px; }
 .job .btn, .card .btn { align-self: flex-start; margin-top: 16px; font-size: 13.5px; padding: 7px 16px; }
 @media (max-width: 900px) { .write-up { grid-template-columns: 1fr; } .system .frame iframe { height: 460px; } }
+
+/* ------------------------------------------------------------ two columns: content, and a sidebar always in view */
+main.layout { display: grid; grid-template-columns: minmax(0, 1fr) 390px; gap: 36px; align-items: start; }
+.side { position: sticky; top: 64px; margin-top: 88px; max-height: calc(100vh - 76px); display: flex; flex-direction: column; padding: 16px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); }
+.side h2 { font-size: 16px; margin-bottom: 10px; padding-bottom: 6px; }
+.side #skills { min-height: 0; overflow-y: auto; scrollbar-width: thin; }
+.side .contact { flex: none; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.side .contact h2 { border: 0; padding-bottom: 0; }
+.side .contact h2::after { display: none; }
+.side .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 0; }
+.side .actions .primary { grid-column: 1 / -1; }
+.side .actions .btn { font-size: 12px; padding: 5px 10px; text-align: center; }
+@media (max-width: 1100px) {
+  main.layout { grid-template-columns: 1fr; gap: 0; }
+  .side { position: static; max-height: none; margin: 56px 0; }
+  .side #skills { overflow: visible; }
+  .main-col { padding-bottom: 0; }
+}
