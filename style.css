@@ -84,17 +84,17 @@ h3 span { font-weight: 500; color: var(--ink-2); }
 
 /* illustration pieces */
 .art .teeth { fill: none; stroke: #4a5361; stroke-width: 9; stroke-dasharray: 3.2 2.6; }
-.art .chain { stroke: #4a5361; stroke-width: 6; stroke-dasharray: 6 3; animation: chain 0.9s linear infinite; }
-@keyframes chain { to { stroke-dashoffset: -18; } }
+.art .chain { stroke: #4a5361; stroke-width: 6; stroke-dasharray: 8 3; animation: chain 0.262s linear infinite; }
+@keyframes chain { to { stroke-dashoffset: -11; } }
+.art .callout { stroke: #1c2430; stroke-width: 1.6; }
+.art .callout-t { font: 600 12px var(--ui); fill: #1c2430; }
+.art .callout-bg { fill: #fff; stroke: #1c2430; stroke-width: 1.4; }
 .art .led { fill: #4dabf7; animation: blink 1.6s ease-in-out infinite; }
 @keyframes blink { 50% { opacity: 0.2; } }
 .art .radio path { fill: none; stroke: #1971c2; stroke-width: 2.4; stroke-linecap: round; animation: pulse 1.8s ease-in-out infinite; }
 .art .radio path:nth-child(2) { animation-delay: 0.3s; }
 .art .radio path:nth-child(3) { animation-delay: 0.6s; }
 @keyframes pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
-.art .unit { fill: #1c2430; }
-.art .screen { fill: #24313f; }
-.art .spark { fill: none; stroke: #3ddc97; stroke-width: 2; stroke-linejoin: round; }
 .art .cut { fill: none; stroke: #9bd99d; stroke-width: 13; stroke-linecap: square; stroke-dasharray: 100; stroke-dashoffset: 100; animation: mow 14s linear infinite; }
 @keyframes mow { to { stroke-dashoffset: 0; } }
 .art .boundary { fill: none; stroke: #e8590c; stroke-width: 2; stroke-dasharray: 5 4; }
