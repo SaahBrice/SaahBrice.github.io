@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robotic Lawn Mower Firmware · Saah Brice</title>
+  <link rel="stylesheet" href="../style.css?v=6">
+</head>
+<body>
+  <nav class="chapters" aria-label="Site">
+    <div class="wrap">
+      <a class="me" href="../">Saah Brice</a>
+      <span class="nav-links">
+        <a href="../#experience">Experience</a>
+        <a href="../#projects">Projects</a>
+        <a href="../#contact">Contact</a>
+      </span>
+    </div>
+  </nav>
+  <header class="page-head">
+    <div class="wrap">
+      <h1>Robotic Lawn Mower Firmware</h1>
+      <p class="org">STIGA S.p.A. · Firmware Development Intern (R&amp;D)</p>
+      <p class="when">07/2025 – 02/2026 · Castelfranco Veneto, Italy</p>
+    </div>
+  </header>
+  <main>
+    <section class="wrap system" aria-label="System diagram">
+      <div class="frame"><iframe src="/protocol-world/?world=stiga" title="Robotic Lawn Mower Firmware: system diagram" loading="lazy"></iframe></div>
+      <p class="note">Press play and click any link to see its signals. Frame contents are illustrative. <a href="/protocol-world/?world=stiga">Open full screen</a></p>
+    </section>
+    <section class="wrap write-up">
+      <article>
+        <h2>System Overview</h2>
+        <p>An STM32 running FreeRTOS runs most of the robot firmware, including navigation, and controls the power board over a custom UART link. An ESP32 handles wireless communication and logging: it reads the GPS and drives a 2G modem over UART, connects to the cloud over Wi-Fi and to the phone app over BLE, and stores logs. The two microcontrollers communicate over a custom UART link.</p>
+      </article>
+      <article>
+        <h2>Responsibilities</h2>
+        <ul>
+          <li>Embedded C++ algorithms for pathfinding, route planning and navigation.</li>
+          <li>Obstacle avoidance and recovery, using Clipper-based geometric processing of lawn boundaries, obstacle regions and no-go zones.</li>
+          <li>Custom UART communication between the ESP and STM32 microcontrollers.</li>
+          <li>Debugging and validation with Python simulations, runtime log analysis and real-world robot testing; builds through a Jenkins CI/CD pipeline.</li>
+        </ul>
+      </article>
+      <article>
+        <h2>Technical Challenges</h2>
+        <p>The robot must navigate reliably on real lawns with irregular boundaries, obstacles and no-go zones, and recover when it is blocked. Field issues had to be reproduced from runtime logs and simulations before being fixed on the robot.</p>
+      </article>
+      <article>
+        <h2>Results</h2>
+        <p>Improved navigation reliability and safety through the obstacle avoidance and recovery work, and a dedicated communication link between the two microcontrollers, validated in simulation and in real-world testing.</p>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap"><p>Saah Nkengmo Rostant Brice · Padova, Italy</p></footer>
+</body>
+</html>

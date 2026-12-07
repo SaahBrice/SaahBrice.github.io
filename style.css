@@ -181,3 +181,21 @@ footer { border-top: 1px solid var(--line); padding-top: 24px; padding-bottom: 4
   .hero-waves .drift, .art .chain, .art .led, .art .radio path, .art .glow, .art .smoke, .art .tower .sig path, .art .flow { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ------------------------------------------------------------ project pages */
+.page-head { background: var(--night); color: #e8edf2; padding: 56px 0 40px; }
+.page-head h1 { font-size: clamp(32px, 5vw, 46px); }
+.page-head .org { color: #f0a25e; margin-top: 8px; }
+.page-head .when { color: #8a99a8; margin-top: 4px; }
+.system { padding-top: 40px; }
+.system .frame { border: 1px solid var(--line); }
+.system .frame iframe { height: 560px; }
+.system .note { margin: 10px 0 0; font-size: 13.5px; color: var(--muted); }
+.write-up { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding-top: 40px; padding-bottom: 72px; }
+.write-up article { padding: 22px; border: 1px solid var(--line); border-radius: 16px; }
+.write-up h2 { font-size: 20px; margin-bottom: 12px; padding-bottom: 8px; }
+.write-up p, .write-up li { color: var(--ink-2); margin: 0; }
+.write-up ul { margin: 0; padding-left: 18px; }
+.write-up li + li { margin-top: 6px; }
+.job .btn, .card .btn { align-self: flex-start; margin-top: 16px; font-size: 13.5px; padding: 7px 16px; }
+@media (max-width: 900px) { .write-up { grid-template-columns: 1fr; } .system .frame iframe { height: 460px; } }

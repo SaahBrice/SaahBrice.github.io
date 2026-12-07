@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bicycle Power Meter Firmware · Saah Brice</title>
+  <link rel="stylesheet" href="../style.css?v=6">
+</head>
+<body>
+  <nav class="chapters" aria-label="Site">
+    <div class="wrap">
+      <a class="me" href="../">Saah Brice</a>
+      <span class="nav-links">
+        <a href="../#experience">Experience</a>
+        <a href="../#projects">Projects</a>
+        <a href="../#contact">Contact</a>
+      </span>
+    </div>
+  </nav>
+  <header class="page-head">
+    <div class="wrap">
+      <h1>Bicycle Power Meter Firmware</h1>
+      <p class="org">M31 Srl · Embedded System Engineer (Low Power Devices / R&amp;D)</p>
+      <p class="when">07/2026 – Present · Padova, Italy</p>
+    </div>
+  </header>
+  <main>
+    <section class="wrap system" aria-label="System diagram">
+      <div class="frame"><iframe src="/protocol-world/?world=m31" title="Bicycle Power Meter Firmware: system diagram" loading="lazy"></iframe></div>
+      <p class="note">Press play and click any link to see its signals. Frame contents are illustrative. <a href="/protocol-world/?world=m31">Open full screen</a></p>
+    </section>
+    <section class="wrap write-up">
+      <article>
+        <h2>System Overview</h2>
+        <p>Strain gauges on the crank spindle measure the torque applied by the rider. An ADC converts the bridge signal and an IMU measures the crank motion; both are read over SPI by a Nordic nRF54L15 running Zephyr RTOS. The firmware computes power and cadence and transmits them over ANT+ to the bike computer and over BLE to the smartphone. The whole system runs on a small battery.</p>
+      </article>
+      <article>
+        <h2>Responsibilities</h2>
+        <ul>
+          <li>R&amp;D of the power meter firmware in C/C++ on Zephyr RTOS.</li>
+          <li>Numerical and algebraic simplification of the processing algorithms.</li>
+          <li>Python-based simulations to validate each change against the original algorithm.</li>
+          <li>Profiling of computation time with hardware cycle counters and test bench equipment.</li>
+        </ul>
+      </article>
+      <article>
+        <h2>Technical Challenges</h2>
+        <p>The device is battery powered, so every microsecond of active computation costs energy. The processing ran on every sample, and any simplification had to give the same results as the original algorithm.</p>
+      </article>
+      <article>
+        <h2>Results</h2>
+        <p>Per-sample computation time reduced from 8 µs to 1 µs (87.5%), with 80% savings in active computation time, validated against simulations and measured on the bench.</p>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap"><p>Saah Nkengmo Rostant Brice · Padova, Italy</p></footer>
+</body>
+</html>
