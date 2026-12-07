@@ -85,7 +85,7 @@ h3 span { font-weight: 500; color: var(--ink-2); }
 /* illustration pieces */
 .art .teeth { fill: none; stroke: #4a5361; stroke-width: 9; stroke-dasharray: 3.2 2.6; }
 .art .chain { stroke: #4a5361; stroke-width: 6; stroke-dasharray: 8 3; animation: chain 0.262s linear infinite; }
-@keyframes chain { to { stroke-dashoffset: -11; } }
+@keyframes chain { to { stroke-dashoffset: 11; } }
 .art .callout { stroke: #1c2430; stroke-width: 1.6; }
 .art .callout-t { font: 600 12px var(--ui); fill: #1c2430; }
 .art .callout-bg { fill: #fff; stroke: #1c2430; stroke-width: 1.4; }
